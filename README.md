@@ -1,6 +1,7 @@
 # Hi there, I'm Harsh Korjani 👋
 
-![Banner Image](blob:https://claude.ai/36afbac4-7893-4eff-ab86-a1c1f9d399ff)
+<img width="1280" height="360" alt="banner" src="https://github.com/user-attachments/assets/7f72e7af-681d-4617-ae45-fa83a187bb66" />
+
 
 ## About Me 🚀
 

@@ -1,8 +1,5 @@
 # Hi there, I'm Harsh Korjani 👋
 
-<img width="1280" height="360" alt="banner" src="https://github.com/user-attachments/assets/7f72e7af-681d-4617-ae45-fa83a187bb66" />
-
-
 ## About Me 🚀
 
 I'm an aspiring Android developer and Computer Science Engineering graduate from UPES. I build with Kotlin, Android Studio and Jetpack Compose, and I have a solid grounding in data structures and algorithms with C++. I've also worked in automation and testing at PwC India, and built a web-based learning platform as an intern at IBM.
